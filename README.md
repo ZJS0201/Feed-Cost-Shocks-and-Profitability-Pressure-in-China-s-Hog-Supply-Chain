@@ -45,7 +45,7 @@ This package is prepared for public archiving together with the manuscript on fe
 ## Suggested repository metadata
 
 - Title: Data for "Feed Cost Shocks and Profitability Pressure in China's Hog Supply Chain: Evidence From a NARDL Analysis"
-- Creators: replace with author names
+- Creators: Jinshuai Zhang
 - Description: Monthly and annual price, cost, and profitability data used to analyze feed cost transmission and supply-chain resilience in China's hog sector.
 - Keywords: hog supply chain; feed cost shocks; profitability pressure; piglet prices; compound feed; NARDL; sustainable food systems
 - License: choose the repository license that matches your sharing preference
