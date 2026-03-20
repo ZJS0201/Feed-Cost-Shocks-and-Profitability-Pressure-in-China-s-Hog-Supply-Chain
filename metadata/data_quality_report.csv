@@ -1,0 +1,9 @@
+﻿variable_name,observations,missing_count,missing_share_pct,min_value,median_value,max_value,negative_count,zero_count,iqr_outlier_count,quality_note
+feed_price_yuan_per_kg,132,0,0.0,2.85,3.1,4.1,0,0,0,no missing values; unit differs from raw material prices quoted per ton
+hog_price_yuan_per_kg,132,0,0.0,11.06,16.39,36.62,0,0,20,no missing values; unit differs from raw material prices quoted per ton
+piglet_price_yuan_per_kg,132,0,0.0,20.23,35.825,94.32,0,0,20,no missing values; unit differs from raw material prices quoted per ton
+soymeal_price_yuan_per_ton,132,0,0.0,2573.48,3235.105,5393.64,0,0,10,no missing values; unit differs from hog and feed prices quoted per kg
+corn_price_yuan_per_ton,132,0,0.0,1522.78,2082.37,2943.48,0,0,0,no missing values; unit differs from hog and feed prices quoted per kg
+wheat_price_yuan_per_ton,132,0,0.0,2246.61,2500.0,3301.45,0,0,16,no missing values; unit differs from hog and feed prices quoted per kg
+annual_cost_yuan_per_head,132,0,0.0,1720.35,2042.4,2806.89,0,0,0,no missing values; annual series repeated across 12 months after yearly join; use for context or mixed-frequency design
+annual_profit_yuan_per_head,132,0,0.0,-255.99,104.34,1392.37,48,0,12,no missing values; contains negative values; negative values are economically plausible because some years have losses; annual series repeated across 12 months after yearly join; use for context or mixed-frequency design

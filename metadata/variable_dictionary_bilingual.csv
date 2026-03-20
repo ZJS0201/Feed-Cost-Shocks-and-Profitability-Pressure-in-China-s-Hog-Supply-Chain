@@ -1,0 +1,13 @@
+﻿variable_name,label_en,label_cn,unit,frequency,dataset,description_en
+date,Month,月份,YYYY-MM,monthly,monthly_raw.csv; monthly_panel.csv,Monthly observation identifier.
+compound_feed_price_yuan_per_kg,Compound feed price,育肥猪配合饲料价格,yuan/kg,monthly,monthly_raw.csv,Monthly compound feed price for fattening pigs.
+hog_price_yuan_per_kg,Hog price,生猪价格,yuan/kg,monthly,monthly_raw.csv; monthly_panel.csv,Monthly live hog price.
+piglet_price_yuan_per_kg,Piglet price,仔猪价格,yuan/kg,monthly,monthly_raw.csv; monthly_panel.csv,Monthly piglet price.
+soymeal_price_yuan_per_ton,Soymeal price,豆粕价格,yuan/ton,monthly,monthly_raw.csv; monthly_panel.csv,Monthly soybean meal price.
+corn_price_yuan_per_ton,Corn price,玉米价格,yuan/ton,monthly,monthly_raw.csv; monthly_panel.csv,Monthly corn price.
+wheat_price_yuan_per_ton,Wheat price,小麦价格,yuan/ton,monthly,monthly_raw.csv; monthly_panel.csv,Monthly wheat price.
+hog_farming_cost_yuan_per_head,Annual hog farming cost,生猪养殖成本,yuan/head,annual,annual_cost_profit_raw.csv,Annual hog farming cost per head.
+profit_yuan_per_head,Annual profit,收益,yuan/head,annual,annual_cost_profit_raw.csv,Annual profit per head; negative values indicate losses.
+feed_cost_index,Feed cost index,饲料成本指数,standardized index,monthly,monthly_panel.csv,"Average standardized index of soymeal, corn, and wheat prices."
+hog_feed_ratio,Hog-to-feed ratio,猪料比,ratio,monthly,monthly_panel.csv,Hog price divided by compound feed price.
+profit_pressure_proxy,Profit pressure proxy,利润压力代理指标,ratio,monthly,monthly_panel.csv,Compound feed price divided by hog price; higher values indicate tighter margins.
